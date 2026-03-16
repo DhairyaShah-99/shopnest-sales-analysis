@@ -1,29 +1,42 @@
-# ShopNest E-Commerce Sales Analysis
+# ShopNest E-Commerce Business Analysis (Power BI)
 
-This project analyzes the ShopNest e-commerce dataset to understand customer behavior, sales trends, and order patterns.
+This project analyzes the ShopNest e-commerce dataset using **Power BI** to uncover insights about sales performance, delivery efficiency, and customer payment behavior.
 
-## Key Analysis Performed
+The goal of the dashboard is to help understand **revenue trends, product performance, delivery delays, and regional sales distribution**.
 
-- Customer distribution and purchasing behavior
-- Order frequency and sales trends
-- Revenue insights from different products
-- Order status analysis
-- Data cleaning and transformation
+## Key Dashboard Insights
+
+- **Monthly On-time vs Delayed Orders** to evaluate delivery performance
+- **Top 10 Product Categories by Total Sales**
+- **State-wise Sales Performance** to identify high-revenue regions
+- **Quarterly Sales Trend** to observe seasonal sales patterns
+- **Yearly Revenue Trend** to track overall business growth
+- **Payment Method Distribution** to understand customer payment preferences
+- **Delayed Orders by Product Category** to detect operational issues
 
 ## Tools Used
 
-Python  
-Pandas  
-NumPy  
-Jupyter Notebook  
+Power BI  
+Data Visualization  
+Business Data Analysis  
 
 ## Dataset
 
-The ShopNest dataset contains information about customers, orders, payments, and products from an e-commerce platform.
+The ShopNest dataset contains information related to:
 
-## Insights
+- Orders
+- Customers
+- Product categories
+- Payments
+- Delivery performance
 
-The analysis helps identify patterns in customer purchases and sales trends that can support business decision-making.
+It represents a real-world e-commerce marketplace dataset used to analyze business operations.
 
-Due to GitHub file size limits, the Power BI (.pbix) file is not included.
-Dashboard preview is available in this repository.
+## Dashboard Preview
+
+![ShopNest Dashboard](shopnest_dashboard_preview.png)
+
+## Note
+
+Due to GitHub file size limits, the **Power BI (.pbix) file is not included** in this repository.  
+The dashboard preview and dataset are available for reference.
