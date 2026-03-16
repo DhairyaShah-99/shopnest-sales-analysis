@@ -33,8 +33,7 @@ The ShopNest dataset contains information related to:
 It represents a real-world e-commerce marketplace dataset used to analyze business operations.
 
 ## Dashboard Preview
-
-![ShopNest Dashboard](shopnest_dashboard_preview.png)
+<img width="1088" height="610" alt="image" src="https://github.com/user-attachments/assets/7f45f0d8-5cc2-4ebe-a831-b3ded4afb123" />
 
 ## Note
 
