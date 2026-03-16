@@ -24,11 +24,14 @@ Business Data Analysis
 
 The ShopNest dataset contains information related to:
 
-- Orders
+- Geolocation
 - Customers
-- Product categories
+- Orders
 - Payments
-- Delivery performance
+- Reviews
+- Products
+- Sellers
+- Categories
 
 It represents a real-world e-commerce marketplace dataset used to analyze business operations.
 
